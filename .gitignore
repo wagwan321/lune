@@ -1,0 +1,10 @@
+# Local tooling
+.claude/
+
+# Raw Instagram downloads (source material; the site uses the optimized .webp files in assets/img/)
+assets/img/ig/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

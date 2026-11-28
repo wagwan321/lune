@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lune — Boutique Pilates Studio · Rabieh, Lebanon</title>
+  <meta name="description" content="Lune is a boutique studio in Rabieh, Lebanon. Lagree, Mat Pilates, Barre, Sculpt and infrared heated classes. Sculpt. Sweat. Strengthen.">
+  <meta name="theme-color" content="#FBF6EC">
+  <meta property="og:title" content="Lune — Take me to the Lune">
+  <meta property="og:description" content="Boutique studio in Rabieh, Lebanon. Lagree · Mat Pilates · Barre · Sculpt · Infrared.">
+  <meta property="og:image" content="assets/img/studio-mirror.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@100;200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body class="is-loading">
+
+  <!-- Moon-phase glyphs (from the Lune identity) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ph-new" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+    <symbol id="ph-crescent" viewBox="0 0 20 20"><path d="M10 1A9 9 0 0 0 10 19A5 9 0 0 1 10 1Z" fill="currentColor"/></symbol>
+    <symbol id="ph-half" viewBox="0 0 20 20"><path d="M10 1A9 9 0 0 0 10 19Z" fill="currentColor"/></symbol>
+    <symbol id="ph-gibbous" viewBox="0 0 20 20"><path d="M10 1A9 9 0 0 0 10 19A5 9 0 0 0 10 1Z" fill="currentColor"/></symbol>
+    <symbol id="ph-full" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__phases">
+        <svg class="phase"><use href="#ph-new"/></svg>
+        <svg class="phase"><use href="#ph-crescent"/></svg>
+        <svg class="phase"><use href="#ph-half"/></svg>
+        <svg class="phase"><use href="#ph-gibbous"/></svg>
+        <svg class="phase"><use href="#ph-full"/></svg>
+      </div>
+      <p class="preloader__line">Take me to the <em>Lune</em></p>
+      <span class="preloader__count">000</span>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label"></span></div><div class="cursor__dot"></div></div>
+  <canvas id="orb" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <a class="nav__logo" href="#top" aria-label="Lune, back to top">
+      <span class="nav__mark"></span>
+      <span class="nav__word">Lune</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#classes">Classes</a>
+      <a href="#studio">Studio</a>
+      <a href="#lagree">Lagree</a>
+      <a href="#team">Team</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn--pill magnetic nav__cta" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener" data-cursor="Book">
+      <span class="btn__fill"></span><span class="btn__text">Book a class</span>
+    </a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" aria-hidden="true">
+    <div class="menu__inner">
+      <a href="#about">About</a>
+      <a href="#classes">Classes</a>
+      <a href="#studio">The Studio</a>
+      <a href="#lagree">Lagree</a>
+      <a href="#team">Team</a>
+      <a href="#visit">Visit us</a>
+      <a class="menu__book" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener">Book on IN2 →</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 00 · HERO -->
+    <section class="hero" id="top">
+      <div class="hero__back" aria-hidden="true">
+        <svg class="orbit" viewBox="0 0 600 600">
+          <defs><path id="orbitPath" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0"/></defs>
+          <circle class="orbit__line" cx="300" cy="300" r="286"/>
+          <circle class="orbit__dot" cx="300" cy="14" r="4"/>
+          <text class="orbit__text"><textPath href="#orbitPath" textLength="1640" lengthAdjust="spacing">PILATES · LAGREE · BARRE · SCULPT · INFRARED · MAT · PILATES · LAGREE · BARRE · SCULPT · INFRARED · MAT · </textPath></text>
+        </svg>
+      </div>
+      <div class="hero__sticky">
+        <div class="hero__fallback" aria-hidden="true"></div>
+        <div class="hero__top">
+          <span>Boutique studio</span>
+
+          <span>Rabieh — Lebanon</span>
+        </div>
+        <h1 class="hero__word" aria-label="Lune, boutique Pilates and Lagree studio in Rabieh">
+          <span class="hl"><span class="hli">L</span></span><span class="hl"><span class="hli">u</span></span><span class="hl"><span class="hli">n</span></span><span class="hl"><span class="hli">e</span></span>
+        </h1>
+        <p class="hero__tag">Pilates, <em>Lagree</em> &amp; Barre studio in Rabieh</p>
+        <div class="hero__bottom">
+          <span class="hero__note">Book on the IN2 app</span>
+          <div class="hero__actions">
+            <span class="hero__scroll"><span class="hero__scroll-line"></span>Scroll</span>
+            <a class="btn btn--pill magnetic" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener" data-cursor="Book"><span class="btn__fill"></span><span class="btn__text">Book your first class</span></a>
+          </div>
+        </div>
+        <div class="hero__veil"></div>
+      </div>
+    </section>
+
+    <!-- 01 · ABOUT -->
+    <section class="about" id="about">
+      <div class="about__head">
+        <p class="eyebrow" data-fade><span class="eyebrow__n">01</span> What is Lune</p>
+        <h2 class="about__title" data-split>A boutique <em>Pilates &amp; Lagree</em> studio in Rabieh, Lebanon.</h2>
+        <p class="about__lede" data-fade>Glowing rooms, five types of classes and instructors who know your name. Come to get stronger, leave feeling lighter.</p>
+      </div>
+      <div class="about__grid">
+        <div class="about__media" data-img-reveal><img src="assets/img/rainbow-arch.webp" alt="The rainbow arch at the entrance of Lune" loading="lazy"></div>
+        <div class="about__facts">
+          <div class="fact" data-fade><svg><use href="#ph-crescent"/></svg><h3>5 ways to move</h3><p>Lagree, Mat Pilates, Barre, Sculpt and infrared-heated classes.</p></div>
+          <div class="fact" data-fade><svg><use href="#ph-half"/></svg><h3>Boutique-size classes</h3><p>Small groups, so your instructor can actually see and correct your form.</p></div>
+          <div class="fact" data-fade><svg><use href="#ph-gibbous"/></svg><h3>Low impact, real results</h3><p>Build strength, tone up and improve your posture without stressing your joints.</p></div>
+          <div class="fact" data-fade><svg><use href="#ph-full"/></svg><h3>Book in seconds</h3><p>Schedule, packages and bookings all live on the IN2 app.</p><a class="link-arrow" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener">Open IN2 <span>↗</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · CLASSES (horizontal) -->
+    <section class="classes" id="classes">
+      <div class="classes__track">
+        <div class="classes__intro">
+          <p class="eyebrow"><span class="eyebrow__n">02</span> Classes</p>
+          <h2 class="h2">Find your <em>orbit.</em></h2>
+          <p class="classes__lede">Five ways to move. One feeling afterwards. Drag your scroll — the week unfolds sideways.</p>
+          <span class="classes__hint">Keep scrolling <span>→</span></span>
+        </div>
+
+        <article class="card" data-cursor="Book">
+          <div class="card__media"><img src="assets/img/lagree-lunge.webp" alt="Lune member lunging on the Lagree Mini Pro" loading="lazy"></div>
+          <div class="card__body">
+            <span class="card__n">01</span>
+            <h3 class="card__title">Lagree</h3>
+            <p>Slow, controlled, relentless. Full-body work on the Mini Pro where every second under tension counts. Slower means harder.</p>
+            <ul class="card__tags"><li>Full body</li><li>Low impact</li><li>High intensity</li></ul>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="Book">
+          <div class="card__media"><img src="assets/img/stretch-lune.webp" alt="Two members stretching on the mat" loading="lazy"></div>
+          <div class="card__body">
+            <span class="card__n">02</span>
+            <h3 class="card__title">Mat <em>Pilates</em></h3>
+            <p>Breath, core, control. Classical foundations with a modern flow, all you need is a mat and a little patience.</p>
+            <ul class="card__tags"><li>Core</li><li>Mobility</li><li>All levels</li></ul>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="Book">
+          <div class="card__media"><img src="assets/img/ball-barre.webp" alt="Member holding a Pilates ball" loading="lazy"></div>
+          <div class="card__body">
+            <span class="card__n">03</span>
+            <h3 class="card__title">Barre</h3>
+            <p>Ballet-inspired pulses, holds and tiny ranges of motion that sculpt long, lean lines. Meet us at the barre.</p>
+            <ul class="card__tags"><li>Toning</li><li>Posture</li><li>Grace</li></ul>
+          </div>
+        </article>
+
+        <article class="card" data-cursor="Book">
+          <div class="card__media"><img src="assets/img/lagree-arms.webp" alt="Member working arms with resistance handles" loading="lazy"></div>
+          <div class="card__body">
+            <span class="card__n">04</span>
+            <h3 class="card__title">Sculpt</h3>
+            <p>Strength-led sessions with light weights and lots of reps. Definition without the bulk, burn without the noise.</p>
+            <ul class="card__tags"><li>Strength</li><li>Definition</li><li>Endurance</li></ul>
+          </div>
+        </article>
+
+        <article class="card card--glow" data-cursor="Book">
+          <div class="card__media"><img src="assets/img/heated.webp" alt="The infrared-heated room with moon-phase windows" loading="lazy"></div>
+          <div class="card__body">
+            <span class="card__n">05</span>
+            <h3 class="card__title">Infrared <em>heat</em></h3>
+            <p>Move in the glow. Infrared-heated classes for a deeper sweat, warmer muscles and a softer stretch.</p>
+            <ul class="card__tags"><li>Heated</li><li>Detox sweat</li><li>Flexibility</li></ul>
+          </div>
+        </article>
+
+        <a class="card card--end" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener" data-cursor="Open">
+          <svg class="card__end-phase"><use href="#ph-full"/></svg>
+          <span class="card__end-k">The full schedule lives on</span>
+          <span class="card__end-t">IN2 <em>app</em></span>
+          <span class="card__end-a">Book your spot →</span>
+        </a>
+      </div>
+      <div class="classes__progress"><span></span></div>
+    </section>
+
+    <!-- 03 · THE SPACE -->
+    <section class="space" id="studio">
+      <div class="space__head">
+        <div>
+          <p class="eyebrow" data-fade><span class="eyebrow__n">03</span> The space</p>
+          <h2 class="h2" data-split>A room that <em>glows.</em></h2>
+        </div>
+        <p class="space__lede" data-fade>A red-lit Lagree room, an infrared room with moon-phase windows and a rainbow arch at the door. Tap a frame to step inside.</p>
+      </div>
+      <div class="panels">
+        <figure class="panel is-open" tabindex="0" role="button" aria-expanded="true" data-cursor="Open" style="--fx:50%;--fy:55%"><img src="assets/img/studio-red.webp" alt="The Lagree room lined with Mini Pro machines under red light" loading="lazy"><figcaption><span class="panel__n">01</span><span class="panel__t">The Lagree <em>room</em></span></figcaption></figure>
+        <figure class="panel" tabindex="0" role="button" aria-expanded="false" data-cursor="Open" style="--fx:78%;--fy:50%"><img src="assets/img/heated.webp" alt="The infrared room with moon-phase windows" loading="lazy"><figcaption><span class="panel__n">02</span><span class="panel__t">Moon <em>windows</em></span></figcaption></figure>
+        <figure class="panel" tabindex="0" role="button" aria-expanded="false" data-cursor="Open" style="--fx:62%;--fy:50%"><img src="assets/img/rainbow-arch.webp" alt="The rainbow arch at the entrance" loading="lazy"><figcaption><span class="panel__n">03</span><span class="panel__t">The <em>entrance</em></span></figcaption></figure>
+        <figure class="panel" tabindex="0" role="button" aria-expanded="false" data-cursor="Open" style="--fx:62%;--fy:40%"><img src="assets/img/lagree-pike.webp" alt="A member mid-class on the Mini Pro" loading="lazy"><figcaption><span class="panel__n">04</span><span class="panel__t">On the <em>Mini Pro</em></span></figcaption></figure>
+        <figure class="panel" tabindex="0" role="button" aria-expanded="false" data-cursor="Open" style="--fx:50%;--fy:62%"><img src="assets/img/instructors.webp" alt="The Lune instructors together at the barre" loading="lazy"><figcaption><span class="panel__n">05</span><span class="panel__t">Your <em>instructors</em></span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 04 · LAGREE TRUTHS (dark) -->
+    <section class="lagree" id="lagree" data-theme="dark">
+      <div class="lagree__head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__n">04</span> The method</p>
+          <h2 class="lagree__title" data-split>Lagree<em>.</em></h2>
+        </div>
+        <div class="lagree__about" data-fade>
+          <p class="lagree__what">What is it?</p>
+          <p class="lagree__def">A <em>high-intensity, low-impact</em> full-body workout done on a machine called the Mini Pro.</p>
+          <p class="lagree__more">Every movement is slow and controlled, so your muscles stay under tension the whole time. You build strength, endurance and tone without jumping or stressing your joints. Beginners welcome: your instructor adapts every move.</p>
+        </div>
+      </div>
+      <p class="lagree__sub" data-fade>Things no one tells you about it <span>↓</span></p>
+      <div class="lagree__grid">
+        <div class="lagree__media">
+          <div class="lagree__frame">
+            <img class="lagree__img is-on" src="assets/img/lagree-pike.webp" alt="Pike on the Lagree machine">
+            <img class="lagree__img" src="assets/img/lagree-correct.webp" alt="Leg work with resistance band">
+            <img class="lagree__img" src="assets/img/lagree-posture.webp" alt="Member standing tall after class">
+            <img class="lagree__img" src="assets/img/lagree-lunge.webp" alt="Slow lunge on the Mini Pro">
+            <span class="lagree__count"><span class="lagree__count-n">01</span> / 04</span>
+          </div>
+        </div>
+        <div class="lagree__truths">
+          <div class="truth is-active"><span class="truth__n">01</span><p class="truth__t">Your legs will shake<em>…</em></p><p class="truth__s">&amp; that's completely normal. It's your muscles meeting slow time under tension.</p></div>
+          <div class="truth"><span class="truth__n">02</span><p class="truth__t">You'll start correcting <em>everyone's</em> posture.</p><p class="truth__s">Friends, family, strangers in the elevator. Sorry in advance.</p></div>
+          <div class="truth"><span class="truth__n">03</span><p class="truth__t">You'll become <em>aware</em> of your posture.</p><p class="truth__s">Shoulders down, ribs in, spine long, even at your desk.</p></div>
+          <div class="truth"><span class="truth__n">04</span><p class="truth__t">Slower means <em>harder.</em></p><p class="truth__s">No momentum, no hiding. That's where the change happens.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · TEAM -->
+    <section class="team" id="team">
+      <div class="team__left">
+        <p class="eyebrow" data-fade><span class="eyebrow__n">05</span> Supportive instructors</p>
+        <h2 class="h2" data-split>Meet the <em>team.</em></h2>
+        <p class="team__lede" data-fade>Certified, kind, and very good at noticing when you're cheating the last rep.</p>
+        <div class="team__photo tilt" data-img-reveal><img src="assets/img/instructors.webp" alt="The Lune instructors together at the barre" loading="lazy"></div>
+      </div>
+      <ul class="team__names">
+        <li><span>Jen</span><svg><use href="#ph-crescent"/></svg></li>
+        <li><span>Sarah</span><svg><use href="#ph-half"/></svg></li>
+        <li><span>Jessy</span><svg><use href="#ph-gibbous"/></svg></li>
+        <li><span>Laura</span><svg><use href="#ph-full"/></svg></li>
+        <li><span>Maya</span><svg><use href="#ph-gibbous"/></svg></li>
+        <li><span>Meghety</span><svg><use href="#ph-half"/></svg></li>
+        <li><span>Fredericca</span><svg><use href="#ph-crescent"/></svg></li>
+      </ul>
+    </section>
+
+    <!-- 06 · STUDIO REMINDERS -->
+    <section class="reminders">
+      <div class="reminders__head">
+        <p class="eyebrow" data-fade><span class="eyebrow__n">06</span> Studio reminders</p>
+        <h2 class="h2" data-split>Before you <em>arrive.</em></h2>
+      </div>
+      <div class="acc">
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">i.</span><span class="acc__t">Arrive with intention</span><span class="acc__plus"></span></button><div class="acc__panel"><p>Make sure to arrive 5 to 10 minutes before class so you can settle in and get ready for your workout.</p></div></div>
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">ii.</span><span class="acc__t">Grip socks on</span><span class="acc__plus"></span></button><div class="acc__panel"><p>Grip socks are a must on the machines and the mat, for your safety and for hygiene. Forgot yours? Pick a pair up at the studio.</p></div></div>
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">iii.</span><span class="acc__t">Tell your instructor</span><span class="acc__plus"></span></button><div class="acc__panel"><p>Injuries, pregnancy, first class ever? Let your instructor know before you start so they can adapt the session for you.</p></div></div>
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">iv.</span><span class="acc__t">Phones on silent</span><span class="acc__plus"></span></button><div class="acc__panel"><p>This hour is yours. Keep phones on silent so everyone can stay in the moment.</p></div></div>
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">v.</span><span class="acc__t">Honor the space</span><span class="acc__plus"></span></button><div class="acc__panel"><p>Store your belongings in our lockers before your class, and leave your station the way you found it.</p></div></div>
+        <div class="acc__item"><button class="acc__btn" aria-expanded="false"><span class="acc__n">vi.</span><span class="acc__t">Cancellation policy</span><span class="acc__plus"></span></button><div class="acc__panel"><p>Plans change, we get it. Please cancel through the IN2 app within the cancellation window so someone on the waitlist can take your spot.</p></div></div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM STRIP -->
+    <section class="igstrip" aria-label="Lune on Instagram">
+      <div class="igstrip__head">
+        <p class="eyebrow" data-fade><svg class="igstrip__ph"><use href="#ph-full"/></svg> On the reformer</p>
+        <a class="link-arrow" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener">@takemetothelune <span>↗</span></a>
+      </div>
+      <div class="igstrip__row"><div class="igstrip__in"><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-pike.webp" alt="Lagree pike" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/stretch-lune.webp" alt="Stretching on the mat" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/studio-red.webp" alt="The red room" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-arms.webp" alt="Arm work" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/rainbow-arch.webp" alt="The rainbow arch" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-correct.webp" alt="Leg work" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/instructors.webp" alt="Our instructors" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/heated.webp" alt="Moon-phase windows" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-class.webp" alt="In session" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/ball-barre.webp" alt="Barre with the Pilates ball" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-posture.webp" alt="Posture" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/workout-sets.webp" alt="The boutique" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/lagree-lunge.webp" alt="Slow lunge" loading="lazy"></a><a class="ig" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><img src="assets/img/studio-mirror.webp" alt="Glowing moons" loading="lazy"></a></div></div>
+    </section>
+
+    <!-- 07 · CTA (moonrise) -->
+    <section class="cta" id="visit" data-theme="dark">
+      <div class="cta__sticky">
+        <p class="eyebrow cta__eyebrow"><span class="eyebrow__n">07</span> Your next orbit</p>
+        <h2 class="cta__title">
+          <span class="cta__line"><span>Take me</span></span>
+          <span class="cta__line"><span>to the <em>Lune.</em></span></span>
+        </h2>
+        <div class="cta__actions">
+          <a class="btn btn--light magnetic" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener" data-cursor="Book"><span class="btn__fill"></span><span class="btn__text">Book on the IN2 app</span></a>
+          <a class="btn btn--ghost magnetic" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener" data-cursor="Follow"><span class="btn__fill"></span><span class="btn__text">@takemetothelune</span></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" data-theme="dark">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__k">Find us</p>
+          <p>Rabieh Guesthouse, Ground Floor<br>Rabieh, Lebanon</p>
+          <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Rabieh+Guesthouse+Lebanon" target="_blank" rel="noopener">Open in Maps <span>↗</span></a>
+        </div>
+        <div>
+          <p class="footer__k">Hours</p>
+          <p>Now open on Sundays<br>10:00 — 13:00</p>
+          <p class="footer__muted">Full weekly schedule on the IN2 app.</p>
+        </div>
+        <div>
+          <p class="footer__k">Follow</p>
+          <a class="link-arrow" href="https://www.instagram.com/takemetothelune/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+          <a class="link-arrow" href="https://in.app.link/YHy348ImG5b" target="_blank" rel="noopener">IN2 app <span>↗</span></a>
+        </div>
+      </div>
+      <div class="footer__word" aria-hidden="true">Lune</div>
+      <div class="footer__base">
+        <span>© 2026 Lune Studio</span>
+        <span class="footer__phases" aria-hidden="true"><svg><use href="#ph-new"/></svg><svg><use href="#ph-crescent"/></svg><svg><use href="#ph-half"/></svg><svg><use href="#ph-gibbous"/></svg><svg><use href="#ph-full"/></svg></span>
+        <span>Sculpt. Sweat. Strengthen.</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/orb.js?v=9"></script>
+  <script src="js/main.js?v=9"></script>
+</body>
+</html>
