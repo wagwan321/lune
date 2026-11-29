@@ -265,7 +265,7 @@ body.nav-dark .nav__cta { background: var(--horizon); color: var(--ink); }
 .classes__intro { width: clamp(280px, 26vw, 520px); flex: none; padding-right: 3vw; }
 .classes__lede { color: var(--ink-2); max-width: 24em; margin: 1.6em 0 2.4em; }
 .classes__hint { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; display: inline-flex; gap: 10px; }
-.classes__hint span { display: inline-block; animation: nudge 1.8s var(--ease-io) infinite; }
+.classes__hint > span:last-child { display: inline-block; animation: nudge 1.8s var(--ease-io) infinite; }
 @keyframes nudge { 50% { transform: translateX(8px); } }
 
 .card {
@@ -533,6 +533,47 @@ body.nav-dark .nav__cta { background: var(--horizon); color: var(--ink); }
 
 @media (max-width: 900px) {
   .ig { width: 52vw; }
+}
+
+/* ---------- PHONES & TABLETS ---------- */
+.classes__hint .hint--touch { display: none; }
+@media (hover: none) {
+  .grain { animation: none; }               /* smoother scrolling on phones */
+}
+@media (max-width: 900px) {
+  /* hero: readable orbit, centred call to action */
+  .orbit__text { font-size: 19px; letter-spacing: .14em; opacity: .85; }
+  .hero__bottom { align-items: center; text-align: center; }
+  .hero__note { display: none; }
+  .hero__actions { width: 100%; justify-content: center; }
+  .hero__actions .btn { height: 50px; padding: 0 30px; font-size: 14px; }
+  .hero__tag { bottom: 128px; }
+
+  /* classes: swipe sideways with a finger, cards snap into place */
+  .classes__hint .hint--desk { display: none; }
+  .classes__hint .hint--touch { display: inline; }
+  .classes { height: auto; overflow: visible; padding: clamp(70px, 10vh, 100px) 0 56px; }
+  .classes__track {
+    width: auto; height: auto; transform: none !important;
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    scroll-padding-left: var(--pad); scrollbar-width: none;
+    padding: 8px var(--pad) 28px; align-items: stretch;
+  }
+  .classes__track::-webkit-scrollbar { display: none; }
+  .classes__intro { width: 74vw; align-self: center; scroll-snap-align: start; }
+  .card { width: 76vw; height: auto; min-height: 0; grid-template-rows: 46vh auto; scroll-snap-align: start; }
+  .card:hover { transform: none; }
+  .card--end { min-height: 46vh; }
+  .classes__progress { position: relative; left: auto; right: auto; bottom: auto; margin: 4px var(--pad) 0; }
+
+  /* studio frames: closed frames are labelled strips, the open one is a big photo */
+  .panels { flex-direction: column; height: auto; gap: 10px; }
+  .panel { flex: none; height: 86px; transition: height .8s var(--ease); }
+  .panel.is-open { height: min(58vh, 480px); }
+  .panel:not(.is-open):hover { transform: none; }
+  .panel:not(.is-open) figcaption { left: 22px; right: 22px; transform: none; bottom: 50%; translate: 0 50%; }
+  .panel:not(.is-open) .panel__t { opacity: 1; transform: none; font-size: 24px; }
+  .panel:not(.is-open)::after { background: linear-gradient(90deg, rgba(21,16,14,.55), rgba(21,16,14,.1)); }
 }
 
 /* ---------- Reduced motion ---------- */

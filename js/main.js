@@ -11,6 +11,7 @@
   const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 
   gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ ignoreMobileResize: true });
 
   /* ---------- Smooth scroll ---------- */
   let lenis = null;
@@ -269,26 +270,38 @@
   const track = $('.classes__track');
   const bar = $('.classes__progress span');
   const dist = () => Math.max(0, track.scrollWidth - document.documentElement.clientWidth);
-  const hTween = gsap.to(track, {
-    x: () => -dist(), ease: 'none',
-    scrollTrigger: {
-      trigger: classes, start: 'top top', end: () => '+=' + Math.max(dist() * 1.5, window.innerHeight * 2.2), pin: true, scrub: 1,
-      invalidateOnRefresh: true, anticipatePin: 1, refreshPriority: 20,
-      onUpdate: self => gsap.set(bar, { scaleX: self.progress })
-    }
-  });
-  $$('.card').forEach((card) => {
-    const img = $('.card__media img', card);
-    if (img) {
-      gsap.fromTo(img, { xPercent: -8 }, {
-        xPercent: 8, ease: 'none',
-        scrollTrigger: { trigger: card, containerAnimation: hTween, start: 'left right', end: 'right left', scrub: true }
-      });
-    }
-    gsap.from(card, {
-      y: 80, rotate: 3, opacity: 0, duration: 1.2, ease: 'expo.out',
-      scrollTrigger: { trigger: card, containerAnimation: hTween, start: 'left 92%' }
+  const mmClasses = gsap.matchMedia();
+  mmClasses.add('(min-width: 901px)', () => {
+    const hTween = gsap.to(track, {
+      x: () => -dist(), ease: 'none',
+      scrollTrigger: {
+        trigger: classes, start: 'top top', end: () => '+=' + Math.max(dist() * 1.5, window.innerHeight * 2.2), pin: true, scrub: 1,
+        invalidateOnRefresh: true, anticipatePin: 1, refreshPriority: 20,
+        onUpdate: self => gsap.set(bar, { scaleX: self.progress })
+      }
     });
+    $$('.card').forEach((card) => {
+      const img = $('.card__media img', card);
+      if (img) {
+        gsap.fromTo(img, { xPercent: -8 }, {
+          xPercent: 8, ease: 'none',
+          scrollTrigger: { trigger: card, containerAnimation: hTween, start: 'left right', end: 'right left', scrub: true }
+        });
+      }
+      gsap.from(card, {
+        y: 80, rotate: 3, opacity: 0, duration: 1.2, ease: 'expo.out',
+        scrollTrigger: { trigger: card, containerAnimation: hTween, start: 'left 92%' }
+      });
+    });
+  });
+  mmClasses.add('(max-width: 900px)', () => {
+    const onSwipe = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      gsap.set(bar, { scaleX: max > 0 ? track.scrollLeft / max : 0 });
+    };
+    track.addEventListener('scroll', onSwipe, { passive: true });
+    onSwipe();
+    return () => track.removeEventListener('scroll', onSwipe);
   });
   gsap.from('.classes__intro > *', {
     y: 40, opacity: 0, duration: 1.3, ease: 'expo.out', stagger: .1,
